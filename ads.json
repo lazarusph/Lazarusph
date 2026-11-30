@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**lazarusph/Lazarusph** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+{
+  "ads_enabled": true,
+  "ads_test_mode": true,
+  "app_open_ads_enabled": true,
+  "interstitial_ads_enabled": true,
+  "banner_ads_enabled": false,
+  "app_open_ad_unit_id": "ca-app-pub-3776471213540155/2372061167",
+  "interstitial_ad_unit_id": "ca-app-pub-3776471213540155/9971133984",
+  "banner_ad_unit_id": "ca-app-pub-3940256099942544/9214589741"
+}
