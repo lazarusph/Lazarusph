@@ -6,7 +6,7 @@
     "emotes_enabled": true,
     "trails_enabled": true,
 
-    "ads_enabled": false,
+    "ads_enabled": true,
     "ads_test_mode": false,
     "rewarded_ads_enabled": false,
 "interstitial_ads_enabled": true,
@@ -14,6 +14,6 @@
     "interstitial_ad_unit_id": "ca-app-pub-3776471213540155/9971133984",
     "app_open_ad_unit_id": "ca-app-pub-3776471213540155/2372061167",
     "banner_ad_unit_id": "",
-    "rewarded_ad_unit_id": "ca-app-pub-3776471213540155/9038271788"
+    "rewarded_ad_unit_id": ""
   }
 }
