@@ -3,7 +3,7 @@
   "ads_test_mode": true,
   "app_open_ads_enabled": true,
   "interstitial_ads_enabled": true,
-  "banner_ads_enabled": false,
+  "banner_ads_enabled": true,
   "app_open_ad_unit_id": "ca-app-pub-3776471213540155/2372061167",
   "interstitial_ad_unit_id": "ca-app-pub-3776471213540155/9971133984",
   "banner_ad_unit_id": "ca-app-pub-3940256099942544/9214589741"
