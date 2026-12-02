@@ -6,7 +6,9 @@
       "enabled": true,
       "skins": {
         "saber_variant": {
-          "enabled": true
+          "enabled": true,
+          "from_skin": "Saber",
+          "skin_name": "Codename - Storm"
         }
       }
     }
