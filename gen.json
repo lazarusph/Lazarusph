@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "fallback_to_zip": true,
+  "heroes": {
+    "saber": {
+      "enabled": true,
+      "skins": {
+        "saber_variant": {
+          "enabled": true
+        }
+      }
+    }
+  }
+}
